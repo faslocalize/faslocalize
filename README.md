@@ -9,7 +9,7 @@ need a human.
 
 ### FAS Vietnamese API (live)
 Translate websites and apps into Vietnamese from 50+ languages.
-- Translation memory first: unchanged strings are never paid for twice
+- Translation memory first: approved strings stay the same between builds
 - Placeholders, tags, ICU plurals, Markdown and URLs locked and verified
 - Number, date, currency, omission and script checks on every line
 - 118 Vietnamese standards rules, 108 with legal or academic citations
@@ -21,7 +21,8 @@ free checker: [Kiểm chuẩn tiếng Việt](https://faslocalize.com/kiem-chuan
 
 ### FAS Multilingual API (beta)
 The same pipeline for English, Japanese, Korean, Chinese (Simplified), Thai and Indonesian targets. One job,
-several languages. Early access: business@faslocalize.com
+up to 8 languages. Early access:
+[faslocalize.com/multilingual-translation-api](https://faslocalize.com/multilingual-translation-api?utm_source=github&utm_medium=profile&utm_campaign=directories-2612)
 
 ### Also
 MTPE and LQA by native linguists, website and game localization, in-person interpreting in Vietnam.
