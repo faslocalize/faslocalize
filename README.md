@@ -1,33 +1,49 @@
 # FAS Localize
 
-**Translation you can publish, with every line checked.** Localization studio in Da Nang, Vietnam.
+FAS Localize is a translation business in Da Nang, Vietnam. We sell translation in two ways: an API that returns text
+you can publish without a reviewer, and native linguists for the text that still needs a person.
 
-AI translation reads fluently and fails quietly: a dropped "not", a missing sentence, a `{name}` placeholder that
-breaks the page, prices in the wrong format, mixed tone. Then nobody knows which lines to trust. We build a
-translation engine that checks its own work line by line and tells you which lines are safe to ship and which
-need a human.
+## FAS Vietnamese API
 
-### FAS Vietnamese API (live)
-Translate websites and apps into Vietnamese from 50+ languages.
-- Translation memory first: approved strings stay the same between builds
-- Placeholders, tags, ICU plurals, Markdown and URLs locked and verified
-- Number, date, currency, omission and script checks on every line
-- 118 Vietnamese standards rules, 108 with legal or academic citations
-- A confidence lane per line: auto-approve, quick review or must review
+Translates websites, apps and shops into Vietnamese from 50+ languages. Every line is translated, checked and marked:
+publish it, glance at it, or let a person decide. Then nobody has to read everything to find the few lines that need it.
 
-**Pricing (USD, excl. VAT):** Free checker key, 5,000 words a month, no card · Starter $49/month (50,000 words) ·
-Growth $99/month (250,000) · Scale $349/month (1,000,000) · Top-up $60 per 100,000 words (valid 12 months) ·
-Enterprise custom. Pay yearly: 12 months for the price of 10.
+- **Your code survives.** Placeholders, tags, plurals and links are compared with the original on every line.
+- **It reads like Vietnamese.** Numbers, dates, prices and forms of address follow 118 rules of written Vietnamese, 108
+  of them with a legal or academic source.
+- **It learns your words.** Your glossary and the lines you approved come first.
 
-Free key for rule checks, no card: [faslocalize.com/developers](https://faslocalize.com/developers?utm_source=github&utm_medium=profile&utm_campaign=directories-2612) ·
-examples: [api-examples](https://github.com/faslocalize/api-examples) ·
-free checker: [Kiểm chuẩn tiếng Việt](https://faslocalize.com/kiem-chuan-tieng-viet?utm_source=github&utm_medium=profile&utm_campaign=directories-2612)
+[Get a free key](https://faslocalize.com/signup?utm_source=github&utm_medium=profile&utm_campaign=directories-2612)
+(5,000 words of checks a month, no card) ·
+[Docs](https://faslocalize.com/docs?utm_source=github&utm_medium=profile&utm_campaign=directories-2612) ·
+[Prices](https://faslocalize.com/pricing?utm_source=github&utm_medium=profile&utm_campaign=directories-2612), from $49 a
+month for 50,000 words
 
-### FAS Multilingual API (beta)
-The same pipeline for English, Japanese, Korean, Chinese (Simplified), Thai and Indonesian targets. One job,
-up to 8 languages. Early access by request, no public price yet:
-[faslocalize.com/multilingual-translation-api](https://faslocalize.com/multilingual-translation-api?utm_source=github&utm_medium=profile&utm_campaign=directories-2612)
+| You work with | Start here |
+|---|---|
+| JSON, PO, XLIFF or Android files, or Python | [api-examples](https://github.com/faslocalize/api-examples) |
+| Claude, Cursor or VS Code | [fas-vietnamese-mcp](https://github.com/faslocalize/fas-vietnamese-mcp) |
+| Pull requests on GitHub | [vietnamese-qa-action](https://github.com/faslocalize/vietnamese-qa-action) |
+| n8n | [n8n-nodes-faslocalize](https://github.com/faslocalize/n8n-nodes-faslocalize) |
+| TypeScript, or the terminal | `npm install @faslocalize/client` · `npx @faslocalize/cli` |
 
-### Also
-MTPE and LQA by native linguists, website and game localization, in-person interpreting in Vietnam.
-4M+ words translated for 500+ clients. [faslocalize.com](https://faslocalize.com/?utm_source=github&utm_medium=profile&utm_campaign=directories-2612)
+No account at hand? The
+[Vietnamese checker](https://faslocalize.com/vietnamese-checker?utm_source=github&utm_medium=profile&utm_campaign=directories-2612)
+finds mistakes in a text right in your browser.
+
+## Open data
+
+[vietnamese-translation-data](https://github.com/faslocalize/vietnamese-translation-data): counts and test sets made on
+public texts, with the method and what each set does not show. CC BY 4.0.
+
+## FAS Multilingual API, in beta
+
+One API key for many languages. Send a file, get it back translated and checked.
+[See how it works](https://faslocalize.com/multilingual-translation-api?utm_source=github&utm_medium=profile&utm_campaign=directories-2612).
+
+## Native linguists
+
+Post-editing of machine translation, quality review, website, software and game localization, AI data and voice-over.
+4M+ words for 500+ clients since 2018.
+[Services](https://faslocalize.com/services?utm_source=github&utm_medium=profile&utm_campaign=directories-2612) ·
+[Ask for a quote](https://faslocalize.com/contact?utm_source=github&utm_medium=profile&utm_campaign=directories-2612)
