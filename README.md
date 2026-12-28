@@ -5,8 +5,8 @@ you can publish without a reviewer, and native linguists for the text that still
 
 ## FAS Vietnamese API
 
-Translates websites, apps and shops into Vietnamese from 50+ languages. Every line is translated, checked and marked:
-publish it, glance at it, or let a person decide. Then nobody has to read everything to find the few lines that need it.
+Translates websites, apps and shops into Vietnamese you can publish without a reviewer, from 50+ languages, at about 1% of
+a human translator's price. Every line is checked, and the few that need a person are marked.
 
 - **Your code survives.** Placeholders, tags, plurals and links are compared with the original on every line.
 - **It reads like Vietnamese.** Numbers, dates, prices and forms of address follow 118 rules of written Vietnamese, 108
@@ -17,7 +17,7 @@ publish it, glance at it, or let a person decide. Then nobody has to read everyt
 (5,000 words of checks a month, no card) ·
 [Docs](https://faslocalize.com/docs?utm_source=github&utm_medium=profile&utm_campaign=directories-2612) ·
 [Prices](https://faslocalize.com/pricing?utm_source=github&utm_medium=profile&utm_campaign=directories-2612), from $49 a
-month for 50,000 words
+month for 50,000 words. That is $0.35 to $0.98 per 1,000 words; a human translator costs $100 to $300.
 
 | You work with | Start here |
 |---|---|
@@ -38,7 +38,8 @@ public texts, with the method and what each set does not show. CC BY 4.0.
 
 ## FAS Multilingual API, in beta
 
-One API key for many languages. Send a file, get it back translated and checked.
+One API key for German, French, Spanish, Japanese, Korean, Chinese (Simplified), Thai, Indonesian and English. Send a file,
+get the same file back in every language, checked and ready to publish.
 [See how it works](https://faslocalize.com/multilingual-translation-api?utm_source=github&utm_medium=profile&utm_campaign=directories-2612).
 
 ## Native linguists
