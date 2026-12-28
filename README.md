@@ -16,8 +16,9 @@ a human translator's price. Every line is checked, and the few that need a perso
 [Get a free key](https://faslocalize.com/signup?utm_source=github&utm_medium=profile&utm_campaign=directories-2612)
 (5,000 words of checks a month, no card) ·
 [Docs](https://faslocalize.com/docs?utm_source=github&utm_medium=profile&utm_campaign=directories-2612) ·
-[Prices](https://faslocalize.com/pricing?utm_source=github&utm_medium=profile&utm_campaign=directories-2612), from $49 a
-month for 50,000 words. That is $0.35 to $0.98 per 1,000 words; a human translator costs $100 to $300.
+[Prices](https://faslocalize.com/pricing?utm_source=github&utm_medium=profile&utm_campaign=directories-2612): $10 for
+10,000 words with no monthly plan, or from $49 a month for 75,000 words. That is $0.35 to $1.00 per 1,000 words; a human
+translator costs $100 to $300.
 
 | You work with | Start here |
 |---|---|
@@ -39,7 +40,8 @@ public texts, with the method and what each set does not show. CC BY 4.0.
 ## FAS Multilingual API, in beta
 
 One API key for German, French, Spanish, Japanese, Korean, Chinese (Simplified), Thai, Indonesian and English. Send a file,
-get the same file back in every language, checked and ready to publish.
+get the same file back in every language, checked and ready to publish, at about 1% of a human translator's price. Beta
+prices from $10 for 10,000 words; keys on request.
 [See how it works](https://faslocalize.com/multilingual-translation-api?utm_source=github&utm_medium=profile&utm_campaign=directories-2612).
 
 ## Native linguists
